@@ -1,0 +1,224 @@
+body{
+    margin: 0;
+}
+
+.zgoraj{
+    width: 100%;
+    height: 120px;
+    display: flex;
+}
+
+.zgoraj1{
+    width: 50%;
+    height: 120px;
+    background-color: rgb(12,59,95);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 20px;
+}
+
+.napis_zgoraj{
+    font-size: 40px;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 80px;
+}
+
+.zgoraj2{
+    width: 50%;
+    height: 120px;
+    background-color: rgb(12,59,95);
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+}
+
+.ozadjeb{
+    width: 100%;
+    height: 500px;
+}
+.okvir{
+    width:100%;
+    min-height: 100vh;
+    background-color: red;
+    background-size: cover;
+    background-position: center center;
+    background-image: url(slika.avif);
+    display: flex;
+    justify-content:center;
+    align-items: last baseline;
+
+}
+h1{
+    margin:0;
+}
+
+.okno{
+    width: 50%;
+    height: 30vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.napis1{
+    font-size: 80px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+    color: rgb(12,59,95);
+    margin-bottom: 20px;
+    
+}
+
+.napis2{
+    font-size: 35px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 0px;
+}
+
+.link{
+    text-decoration: none;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    margin-right: 80px;
+}
+
+.okvir2{
+    height: 70vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.kartica{
+    background-color: white;
+    height: 40vh;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 0px;
+
+}
+
+.kartica_naslov{
+    color: rgb(12,59,95);
+    font-size: 50px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 20px;
+
+}
+
+.kartica_opis{
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin: 20px;
+}
+
+.gumb{
+  display: flex; 
+  justify-content: center; 
+  align-items: center;      
+  background-color: transparent; 
+  border: 1px solid rgb(12, 60, 96); 
+  border-radius: 0px;   
+  padding: 0px;          
+  width: 180px;          
+  height: 130px;          
+  box-shadow: none;      
+  cursor: pointer;       
+  text-decoration: none; 
+  margin-top: 40px;
+  
+}
+
+.gumb_zgor{
+  display: flex; 
+  justify-content: center; 
+  align-items: center;      
+  background-color: transparent; 
+  border: 1px solid rgb(12, 60, 96); 
+  border-radius: 0px;   
+  padding: 0px;          
+  width: 230px;          
+  height: 55px;          
+  box-shadow: none;      
+  cursor: pointer;       
+  text-decoration: none; 
+  margin: 0px;
+  
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+.gumb_napis {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 16px;       
+  font-weight: 400;                           
+  color: rgb(12, 59, 95); 
+  text-align: start;     
+  line-height: 22.4px;   
+}
+
+.okvir3{
+    width: 100%;
+    height: 70vh;
+    background-color: rgb(12,59,95);
+    background-size: cover;
+    background-position: center center;
+    background-image: url(slika2.avif);
+    
+}
+
+.filter{
+    width: 100%;
+    height: 70vh;
+    background-color:lightsteelblue;
+    opacity: 0.9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+    
+}
+
+.kartica_about{
+    height: 50vh;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.okvir4{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+
+    
+}
+
+.slike{
+    margin-top: 0px;
+}
+
+#our_services{
+    margin-bottom: 0px;
+}
